@@ -1,0 +1,162 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{caption}
+\usepackage{array}
+
+\geometry{margin=1in}
+\onehalfspacing
+
+% Title information
+\title{\textbf{Introduction to LaTeX}\\[0.4cm]
+       \large AICT Lab Report -- Week 09 \& 10}
+\author{Moattar Sehar\\
+        BS English Language and Literature\\
+        Registration No.: 2026-ENG-6}
+\date{\today}
+
+\begin{document}
+
+% Title page
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    {\Large \textbf{AICT Lab Report}\par}
+    \vspace{0.5cm}
+    {\huge \textbf{Introduction to LaTeX}\par}
+    \vspace{0.5cm}
+    {\large Lab Project -- Week 09 \& 10\par}
+    \vspace{2cm}
+
+    {\large \textbf{Submitted by}\par}
+    \vspace{0.3cm}
+    {\Large Moattar Sehar\par}
+    \vspace{0.2cm}
+    {\large BS English Language and Literature\par}
+    {\large Registration No.: 2026-ENG-6\par}
+
+    \vfill
+    {\large \textbf{Course:} AICT\par}
+    \vspace{0.3cm}
+    {\large \today\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+LaTeX is a document preparation system used to create well-structured academic
+and technical documents. It is especially useful for formatting mathematical
+equations, tables, figures, and references. Overleaf provides an online
+environment where users can write LaTeX code and view the compiled document.
+
+LaTeX separates the content of a document from its formatting. This makes it
+easier to maintain a consistent and professional layout. Lamport introduced
+LaTeX as a document preparation system for producing high-quality documents
+\cite{lamport1994latex}.
+
+\section{Objectives}
+The main objectives of this lab project are:
+\begin{itemize}
+    \item To understand the basic structure of a LaTeX document.
+    \item To format text using LaTeX commands.
+    \item To create lists and tables.
+    \item To insert and caption an image.
+    \item To write mathematical equations.
+    \item To add citations and generate a bibliography.
+\end{itemize}
+
+\section{Basic LaTeX Structure}
+A LaTeX document begins with the \texttt{\textbackslash documentclass}
+command. Packages are included in the preamble to add features. The
+\texttt{document} environment contains the content that appears in the
+final PDF.
+
+\subsection{Text Formatting}
+LaTeX provides simple commands for changing the appearance of text.
+For example, \textbf{bold text}, \textit{italic text}, and
+\underline{underlined text} can be produced using formatting commands.
+
+\section{Results}
+This section presents a sample table and a figure created for the lab project.
+
+\subsection{Student Marks Table}
+Table \ref{tab:marks} shows sample student marks. The values are illustrative
+and are included to demonstrate table formatting in LaTeX.
+
+\begin{table}[h]
+    \centering
+    \caption{Student Marks Table}
+    \label{tab:marks}
+    \begin{tabular}{|c|l|c|}
+        \hline
+        \textbf{Roll No.} & \textbf{Student Name} & \textbf{Marks} \\
+        \hline
+        01 & Ayesha & 85 \\
+        \hline
+        02 & Ali & 78 \\
+        \hline
+        03 & Sara & 92 \\
+        \hline
+        04 & Hamza & 81 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Adding a Figure}
+Figure \ref{fig:stages} is an example of an image inserted using the
+\texttt{graphicx} package. The image file is included with this project.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.72\textwidth]{report_stages.png}
+    \caption{Stages of Preparing an Academic Report}
+    \label{fig:stages}
+\end{figure}
+
+\section{Mathematical Equations}
+LaTeX can display mathematical expressions in both inline and displayed form.
+The following examples demonstrate a quadratic formula, an integral, and a
+matrix.
+
+\subsection{Quadratic Formula}
+The quadratic formula is used to find the roots of a quadratic equation:
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+
+\subsection{Integral}
+The following definite integral represents the area under the curve
+\(y=x^2\) from 0 to 1:
+\[
+\int_{0}^{1} x^2\,dx = \frac{1}{3}
+\]
+
+\subsection{Matrix}
+The following is a \(2 \times 2\) matrix:
+\[
+A =
+\begin{bmatrix}
+1 & 2 \\
+3 & 4
+\end{bmatrix}
+\]
+
+\section{Citations and References}
+Citations are used to acknowledge information taken from published sources.
+LaTeX can manage references through a separate BibTeX file. For example,
+Lamport's book explains the LaTeX document preparation system
+\cite{lamport1994latex}. A research article discussing LaTeX's role in
+scientific communication is also included in the references
+\cite{mittelbach1992latex3}.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
